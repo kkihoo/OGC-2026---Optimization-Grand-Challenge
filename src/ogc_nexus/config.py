@@ -9,11 +9,6 @@ from ogc_nexus.search.portfolio import DEFAULT_ARMS, WIDE_SEARCH_ARMS
 
 MODEL_NAME = "OGC NEXUS Solver"
 MODEL_VERSION = "V4"
-SUBMISSION_SHA256 = (
-    "d87f9fe1b4daf6c011d98924750c5c32cbfc1d31af20d7759f555c759170114f"
-)
-TIER_PROGRESSION = (13, 12, 9)
-
 _WINNER_PRIORITY_LABELS = (
     "off",
     "search",
@@ -80,8 +75,6 @@ __all__ = [
     "DEFAULT_ARM_LABELS",
     "MODEL_NAME",
     "MODEL_VERSION",
-    "SUBMISSION_SHA256",
-    "TIER_PROGRESSION",
     "V4_ARMS",
     "V4_CONFIG",
     "V4Config",

@@ -1,9 +1,4 @@
-"""Explicit orchestration for the submitted V4 policy.
-
-The submission accumulated eleven historical wrappers.  This module expresses
-their final behavior directly: floor capture, reserved portfolio budget,
-dual-genotype funnel eligibility, tail reclaim, and repair-candidate selection.
-"""
+"""V4 orchestration for floor capture, search routing, and tail budgets."""
 
 from __future__ import annotations
 

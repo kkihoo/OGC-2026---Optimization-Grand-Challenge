@@ -1,4 +1,4 @@
-"""Public entry point for the cleaned OGC NEXUS V4 implementation."""
+"""Public entry point for OGC NEXUS V4."""
 
 from __future__ import annotations
 

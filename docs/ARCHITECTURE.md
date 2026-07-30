@@ -62,12 +62,12 @@ For guarded small profiles, `optimization.small_cp` runs one conservative boundi
 
 - `construction.dense_bitset`: integer-grid occupancy and crane-aware construction
 - `geometry.polygon`: exact-polygon overflow candidates
-- `geometry.anchor_backend`: submitted compiled anchor kernel adapter
+- `geometry.anchor_backend`: compiled anchor kernel adapter
 - `geometry.kernel_polygon`: final compiled candidate ranking and builder selection
 - `geometry.triangle_collision`: conservative topology/triangle collision screens
 - `geometry.candidates`: bounded contact and integer-coordinate candidates
 
-The four `.so` files are the exact binaries from V4, relocated under `ogc_nexus.native`. If the compiled builder is disabled or unavailable, the code fails open to the Python/Shapely builder.
+The four V4 `.so` kernels are packaged under `ogc_nexus.native`. If the compiled builder is disabled or unavailable, the code fails open to the Python/Shapely builder.
 
 ## Concurrency and safety
 
