@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ogc-nexus-v4"
+version = "4.0.0"
+description = "Tier 9 final solver for the OGC 2026 Optimization Grand Challenge"
+readme = "README.md"
+requires-python = "==3.12.*"
+authors = [{ name = "Team SDOlab" }]
+dependencies = [
+  "numpy>=1.26,<3",
+  "shapely>=2.1",
+  "ortools==9.15.6755",
+]
+
+[project.urls]
+Repository = "https://github.com/kkihoo/OGC-2026---Optimization-Grand-Challenge"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ogc_nexus.native" = ["*.so"]
